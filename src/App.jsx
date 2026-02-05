@@ -192,26 +192,6 @@ function App() {
         </div>
       </header>
 
-      <section className="settings">
-        <div>
-          <h2>Phrase list</h2>
-          <p className="subtitle">
-            Enter one phrase per line. Updates are saved locally.
-          </p>
-        </div>
-        <div className="settings-body">
-          <textarea
-            value={phraseText}
-            onChange={(event) => setPhraseText(event.target.value)}
-            rows={6}
-            spellCheck={false}
-          />
-          <div className="settings-meta">
-            {parsePhrases(phraseText).length} phrases
-          </div>
-        </div>
-      </section>
-
       <section className="status" aria-live="polite">
         <span className={hasBingo ? 'bingo on' : 'bingo'}>
           {hasBingo ? 'Bingo!' : 'No bingo yet'}
@@ -248,6 +228,26 @@ function App() {
           )
         })}
       </main>
+
+      <section className="settings">
+        <div>
+          <h2>Phrase list</h2>
+          <p className="subtitle">
+            Enter one phrase per line. Updates are saved locally.
+          </p>
+        </div>
+        <div className="settings-body">
+          <textarea
+            value={phraseText}
+            onChange={(event) => setPhraseText(event.target.value)}
+            rows={6}
+            spellCheck={false}
+          />
+          <div className="settings-meta">
+            {parsePhrases(phraseText).length} phrases
+          </div>
+        </div>
+      </section>
     </div>
   )
 }
