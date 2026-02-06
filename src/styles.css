@@ -8,7 +8,7 @@
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   line-height: 1.4;
   color: #101418;
-  background-color: #f4f6fb;
+  background-color: #f0fdf4;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
 }
@@ -16,7 +16,7 @@
 body {
   margin: 0;
   min-height: 100vh;
-  background: linear-gradient(180deg, #f4f6fb 0%, #e9eef8 100%);
+  background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
 }
 
 #root {
@@ -66,19 +66,19 @@ h1 {
 
 .reset {
   border: none;
-  background-color: #2a4bff;
+  background-color: #16a34a;
   color: #fff;
   font-weight: 600;
   padding: 12px 18px;
   border-radius: 999px;
   cursor: pointer;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
-  box-shadow: 0 10px 20px rgba(42, 75, 255, 0.2);
+  box-shadow: 0 10px 20px rgba(22, 163, 74, 0.2);
 }
 
 .reset.ghost {
-  background: #e9edf8;
-  color: #2a4bff;
+  background: #dcfce7;
+  color: #16a34a;
   box-shadow: none;
 }
 
@@ -112,7 +112,7 @@ h1 {
 }
 
 .settings textarea:focus {
-  outline: 2px solid rgba(42, 75, 255, 0.35);
+  outline: 2px solid rgba(22, 163, 74, 0.35);
   border-color: transparent;
 }
 
@@ -136,8 +136,8 @@ h1 {
   font-weight: 700;
   padding: 6px 12px;
   border-radius: 999px;
-  background: #e9edf8;
-  color: #2a4bff;
+  background: #dcfce7;
+  color: #16a34a;
 }
 
 .bingo.on {
@@ -175,13 +175,13 @@ h1 {
 }
 
 .tile.marked {
-  background: #2a4bff;
+  background: #16a34a;
   color: #fff;
 }
 
 .tile.free {
-  background: #f7f2ff;
-  color: #5b3cff;
+  background: #f0fdf4;
+  color: #15803d;
   cursor: default;
 }
 
